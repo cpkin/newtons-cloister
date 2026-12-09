@@ -4,6 +4,7 @@ A free echo and reverb plugin built on real acoustics. Add walls to a brick cloi
 
 - **Download:** [latest release](https://github.com/cpkin/newtons-cloister/releases/latest)
 - **Try it in your browser:** [fv1tool.com/NewtonsCloister](https://fv1tool.com/NewtonsCloister/)
+- **Manual:** [how to use it](MANUAL.md)
 - **Feedback and bug reports:** [open an issue](https://github.com/cpkin/newtons-cloister/issues/new/choose)
 
 This repository holds the downloads, install instructions and feedback for Newton's Cloister. The plugin's source code is not public.
@@ -53,6 +54,10 @@ The plugin window uses Microsoft Edge WebView2, which comes with Windows 10 and 
 ## Uninstall
 
 Delete `NewtonsCloister.vst3` from the folder you copied it into and rescan in your DAW.
+
+## The name
+
+Isaac Newton estimated the speed of sound by timing echoes in a cloister at Trinity College, Cambridge; tradition places it in the north cloister of Nevile’s Court. He reported the result in the Principia (1687) and later adjusted his figures. The Institute of Physics [tells the story and checks it](https://spark.iop.org/newtons-experimental-fudges).
 
 ## Terms
 
