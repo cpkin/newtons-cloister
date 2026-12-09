@@ -1,0 +1,10 @@
+name: Idea or feedback
+description: A feature you'd like, or what you think of it
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea or feedback
+    validations:
+      required: true

@@ -1,0 +1,38 @@
+name: Windows test report
+description: Tell me how the untested Windows version went, good or bad
+labels: [windows]
+body:
+  - type: dropdown
+    id: result
+    attributes:
+      label: How did it go?
+      options:
+        - Works fine
+        - Works with problems
+        - Doesn't load
+    validations:
+      required: true
+  - type: input
+    id: osver
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: true
+  - type: input
+    id: host
+    attributes:
+      label: DAW and version
+      placeholder: "Ableton Live 12.1"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Plugin version
+      placeholder: "0.9.0"
+  - type: textarea
+    id: notes
+    attributes:
+      label: Details
+      description: Did the window show up? Did presets, test sounds and tempo sync work? Any crashes or glitches?

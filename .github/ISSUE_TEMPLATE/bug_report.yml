@@ -1,0 +1,46 @@
+name: Bug report
+description: Something doesn't work or sounds wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Plugin version
+      placeholder: "0.9.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Computer
+      options:
+        - Mac with Apple silicon
+        - Mac with Intel
+        - Windows
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: osver
+    attributes:
+      label: Operating system version
+      placeholder: "macOS 15.2 or Windows 11 24H2"
+  - type: input
+    id: host
+    attributes:
+      label: DAW and version
+      placeholder: "Ableton Live 12.1"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Settings or preset you used, screenshots, crash reports.
