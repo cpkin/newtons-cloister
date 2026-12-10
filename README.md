@@ -1,6 +1,6 @@
 # Newton's Cloister
 
-A free echo and reverb plugin built on real acoustics. Add walls to a brick cloister one at a time and hear slapback, flutter, comb filtering and reverb grow out of the geometry.
+A free delay and reverb plugin built on room acoustics. Add walls to a brick cloister one at a time and hear slapback, flutter, comb filtering and reverb grow out of the geometry.
 
 - **Download:** [latest release](https://github.com/cpkin/newtons-cloister/releases/latest)
 - **Try it in your browser:** [fv1tool.com/NewtonsCloister](https://fv1tool.com/NewtonsCloister/)
